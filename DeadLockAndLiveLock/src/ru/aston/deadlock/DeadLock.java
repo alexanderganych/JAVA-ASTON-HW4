@@ -35,5 +35,4 @@ public class DeadLock {
         });
         return thread2;
     }
-
 }
